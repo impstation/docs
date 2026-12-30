@@ -31,6 +31,16 @@ This is a cartoon world, where horror wraps around to being comedy. When designi
 
 Maximize these silly situations whenever you possibly can.
 
+### Playing in a World that Hates You
+
+Impstation is inherently and purposefully unjust. The dystopia created and enforced by the in-world megacorporation of Nanotrasen does not care how its employees are treated, or whether they live or die, as long as their bottom line remains intact. Nanotrasen is, intentionally, a simulacrum of all the worst facets of capitalism we see in the real world.
+
+You have the choice as to how your character reacts to the world they exist in, what injustices they oppose, and what injustices they perpetuate (knowingly or not).
+
+Impstation is not intended to be an escapist experience. Between the moments of horrific and absurd comedy, the setting is cruel to its inhabitants, and we find pathos in interrogating how the employees of Nanotrasen survive a shift. Are they jaded by their time working for the company? Do they try and fight the system? Have they even realized that they're just another cog in the machine?
+
+While the world of the theatre may, at times, carry undertones of or embrace the bigotry present in reality, **Impstation has a zero tolerance policy for anyone who would use this principle to discriminate against fellow players**. Players are encouraged to make use of a range of out-of-character communication channels (Ahelp, Modmail, LOOC, accessibility notifiers, etc.) to establish roleplay boundaries, and to notify administrators if they ever encounter a situation which causes them discomfort. Any roleplay circumstance in which players feel they are encouraged to engage with these undertones of bigotry on a deeper level should be opt-in (for example, traits in the 'disability' category, or playing the Silicon or Familiar roles).
+
 ### There is no Winning or Losing
 
 Space Station 14 is a game that can be ruined for someone very easily if they approach it with the wrong mindset. If you approach Space Station 14 in the same way you would approach Among Us or other social deduction games, you WILL become bored VERY quickly. Rather, ask yourself, what would my Thaven-Lizard-Moth abomination be thinking in this exact moment? Would they be thinking about winning? Or rather, thinking about when their next smokebreak is?
